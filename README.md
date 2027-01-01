@@ -26,15 +26,15 @@ Ad campaign data, including platform, ad type, campaign name, target interests, 
 
 ### Facebook
 
-!\[Facebook dashboard](images/facebook.png)
+![Facebook dashboard](images/facebook.png)
 
 ### Instagram
 
-!\[Instagram dashboard](images/instagram.png)
+![Instagram dashboard](images/instagram.png)
 
 ### Calendar Tooltip
 
-!\[Calendar tooltip](images/calendar\_tooltip.png)
+![Calendar tooltip](images/calendar\_tooltip.png)
 
 ## Key Findings
 
@@ -74,5 +74,5 @@ Ad campaign data, including platform, ad type, campaign name, target interests, 
 
 ## Author
 
-Udayasree Thirumala
+Udayasree T
 
