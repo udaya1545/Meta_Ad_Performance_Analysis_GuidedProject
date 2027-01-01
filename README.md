@@ -56,11 +56,6 @@ Ad campaign data, including platform, ad type, campaign name, target interests, 
 |Engagement rate|13.6%|13.6%|
 |Conversion rate|5.2%|4.8%|
 
-**Ad type (July view)**
-
-* Facebook: Stories had the most impressions (24.2K), and Video had the highest engagement rate (14.3%)
-* Instagram: Carousel had the highest conversion rate (5.9%), and Video the lowest (2.9%)
-
 ## Conclusion and Recommendations
 
 * Facebook delivers more volume, while both platforms engage at a similar rate
